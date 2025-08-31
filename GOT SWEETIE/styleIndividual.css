@@ -1,0 +1,80 @@
+body {
+	background: linear-gradient(135deg, #f8f5f2 0%, #f3e7d9 100%);
+	color: #3d2c1e;
+}
+ .navbar-expand-lg {
+      background-color: #ff8903a4;
+    }
+/* Cartão customizado para produtos */
+.egua-card {
+	background: #fff8f0;
+	color: #a86c2c;
+	border: 2px solid #d4a04a;
+	box-shadow: 0 4px 18px #e0c9a6a0;
+	border-radius: 18px;
+	transition: transform 0.2s, box-shadow 0.2s;
+}
+.egua-card:hover {
+	transform: translateY(-6px) scale(1.03);
+	box-shadow: 0 8px 32px #d4a04a55;
+}
+.egua-title {
+	font-family: 'Cinzel', serif;
+	color: #a86c2c;
+	letter-spacing: 2px;
+	text-shadow: 1px 1px 6px #ffe6b0;
+}
+.bolo-title {
+	font-size: 2.2rem;
+	color: #a86c2c;
+}
+.bolo-badge {
+	font-size: 1rem;
+	letter-spacing: 1px;
+	background: #d4a04a;
+	color: #fff;
+	border-radius: 12px;
+	padding: 2px 10px;
+}
+.bolo-desc {
+	color: #5a3c1a;
+	font-size: 1.15rem;
+}
+.bolo-list {
+	color: #a86c2c;
+	font-size: 1.08rem;
+	text-align: left;
+	max-width: 350px;
+	margin: auto auto 1rem auto;
+}
+.bolo-img {
+	max-height: 340px;
+	background: #fff8f0;
+	box-shadow: 0 0 24px #d4a04a44;
+	border-radius: 18px;
+}
+.bolo-btn-pedir {
+	font-family: 'Cinzel', serif;
+	font-size: 1.2rem;
+	letter-spacing: 1px;
+	border-radius: 30px;
+	box-shadow: 0 0 16px #d4a04a44;
+	padding: 0.75rem 2rem;
+	font-weight: bold;
+	background: linear-gradient(90deg,#d4a04a,#a86c2c);
+	color: #fff;
+	border: none;
+	transition: background 0.2s;
+}
+.bolo-btn-pedir:hover {
+	background: linear-gradient(90deg,#a86c2c,#d4a04a);
+}
+
+.footer-got-sweetie {
+	background: #a86c2c;
+	color: #fff;
+	border-top-left-radius: 24px;
+	border-top-right-radius: 24px;
+	box-shadow: 0 -2px 12px #d4a04a44;
+	align-items: last baseline;
+}

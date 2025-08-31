@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Home - Égua do doce!</title>
+    <link rel="icon" type="image/png" href="LOGO/eguadoce.png" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css"
+    />
+    <link
+      rel="import"
+      href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&display=swap"
+    />
+  </head>
+  <style>
+    body {
+      background: linear-gradient(135deg, #f8f5f2 0%, #d49a57 100%);
+      color: #3d2c1e;
+      font-family: 'Segoe UI', Arial, sans-serif;
+    }
+
+     .navbar-expand-lg {
+      background-color: #ff8903a4;
+    }
+    .carousel-got-sweetie {
+      max-width: 500px;
+      width: 100%;
+    }
+    .carousel-img-fit {
+      max-height: 300px;
+      width: auto;
+      object-fit: contain;
+      background: #18141a;
+      border-radius: 10px;
+      margin: 0 auto;
+      display: block;
+    }
+    .carousel-item::after {
+      content: "";
+      position: absolute;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background: linear-gradient(180deg,rgba(255,255,255,0.1) 60%,rgba(168,108,44,0.18) 100%);
+      border-radius: 18px;
+      z-index: 1;
+    }
+    .carousel-item img {
+      position: relative;
+      z-index: 0;
+    }
+    
+    .destaques h2 {
+      font-family: 'Cinzel', serif;
+      color: #a86c2c;
+      letter-spacing: 2px;
+      font-size: 2.2rem;
+    }
+    .card {
+      border: none;
+      border-radius: 18px;
+      box-shadow: 0 4px 18px #e0c9a6a0;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+    .card:hover {
+      transform: translateY(-6px) scale(1.03);
+      box-shadow: 0 8px 32px #d4a04a55;
+    }
+    .card-title {
+      color: #a86c2c;
+      font-family: 'Cinzel', serif;
+      font-size: 1.3rem;
+    }
+    .card-text {
+      color: #5a3c1a;
+    }
+    .btn-danger {
+      background: linear-gradient(90deg,#d4a04a,#a86c2c);
+      border: none;
+      color: #fff;
+      font-weight: 600;
+      border-radius: 24px;
+      box-shadow: 0 2px 8px #d4a04a44;
+      transition: background 0.2s;
+    }
+    .btn-danger:hover {
+      background: linear-gradient(90deg,#a86c2c,#d4a04a);
+    }
+    .footer-got-sweetie {
+      background: #a86c2c;
+      color: #fff;
+      border-top-left-radius: 24px;
+      border-top-right-radius: 24px;
+      box-shadow: 0 -2px 12px #d4a04a44;
+    }
+    .footer-got-sweetie a {
+      color: #ffe6b0 !important;
+      font-size: 1.2rem;
+    }
+    .footer-got-sweetie a:hover {
+      color: #fff8f0 !important;
+    }
+  </style>
+
+  <body>
+    <nav class="navbar navbar-expand-lg" data-bs-theme="dark">
+      <div class="container-fluid">
+        <a class="navbar-brand" href="inicio.html">
+          <img
+            src="LOGO/eguadoce.png"
+            alt="Logo"
+            width="30"
+            height="30"
+            class="d-inline-block align-text-top"
+          />
+          Égua do doce!
+        </a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+          aria-controls="navbarNav"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav">
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="inicio.html">Início</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="Produtos.html">Produto</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="sobre.html">Sobre</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+<div class="d-flex justify-content-center">
+  <div id="carouselExample" class="carousel slide carousel-got-sweetie" data-bs-ride="carousel">
+    <div class="carousel-inner">
+      <div class="carousel-item active position-relative">
+        <img src="IMG PRODUTOS/bolo-de-castanha-do-para.jpg" class="d-block mx-auto carousel-img-fit" alt="Bolo de Castanha do Pará">
+        <div class="carousel-caption d-none d-md-block">
+          <h5 style="color:#fff8f0;text-shadow:2px 2px 8px #a86c2c;font-family:'Cinzel',serif;">Sabor Amazônico</h5>
+          <p>Doces artesanais com ingredientes regionais</p>
+        </div>
+      </div>
+      <div class="carousel-item position-relative">
+        <img src="IMG PRODUTOS/bolo-de-macaxeira-doces.jpg" class="d-block mx-auto carousel-img-fit" alt="Bolo de Macaxeira com Doce de Leite">
+        <div class="carousel-caption d-none d-md-block">
+          <h5 style="color:#fff8f0;text-shadow:2px 2px 8px #a86c2c;font-family:'Cinzel',serif;">Tradição e Sabor</h5>
+          <p>Receitas típicas paraenses feitas com carinho</p>
+        </div>
+      </div>
+      <div class="carousel-item position-relative">
+        <img src="IMG PRODUTOS/bombom-de-castanha-do-para.jpg" class="d-block mx-auto carousel-img-fit" alt="Bombom de Castanha do Pará">
+        <div class="carousel-caption d-none d-md-block">
+          <h5 style="color:#fff8f0;text-shadow:2px 2px 8px #a86c2c;font-family:'Cinzel',serif;">Experimente!</h5>
+          <p>O melhor da doçaria regional na sua mesa</p>
+        </div>
+      </div>
+    </div>
+    <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Anterior</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+      <span class="carousel-control-next-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Próximo</span>
+    </button>
+  </div>
+</div>
+<div class="destaques">
+  <h2 class="text-center my-4" style="font-family: 'Cinzel', serif; color: #532600;">
+    Produtos em Destaque
+  </h2>
+  <div class="container">
+    <div class="row">
+      <div class="col-md-4 mb-4">
+        <div class="card h-100">
+          <img src="IMG PRODUTOS/bolo-de-castanha-do-para.jpg" class="card-img-top" alt="Bolo de Castanha do Pará">
+          <div class="card-body">
+            <h5 class="card-title">Bolo de Castanha do Pará</h5>
+            <p class="card-text">Delicioso bolo feito com castanhas do Pará, perfeito para qualquer ocasião.</p>
+            <a href="BoloC.html" class="btn btn-danger w-100">Ver detalhes</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4 mb-4">
+        <div class="card h-100">
+          <img src="IMG PRODUTOS/bolo-de-macaxeira-doces.jpg" class="card-img-top" alt="Bolo de Macaxeira com Doce de Leite">
+          <div class="card-body">
+            <h5 class="card-title">Bolo de Macaxeira com Doce de Leite</h5>
+            <p class="card-text">Saboroso bolo de macaxeira recheado com doce de leite, uma combinação irresistível.</p>
+            <a href="BoloM.html" class="btn btn-danger w-100">Ver detalhes</a>
+</div> 
+        </div>
+</div>
+      <div class="col-md-4 mb-4">
+        <div class="card h-100">
+          <img src="IMG PRODUTOS/bombom.jpg" class="card-img-top" alt="Bombom de Cupuaçu">
+          <div class="card-body">
+            <h5 class="card-title">Bombom de Cupuaçu</h5>
+            <p class="card-text">Delicioso bombom feito com cupuaçu, trazendo o sabor exótico da Amazônia.</p>
+            <a href="Bombom-Cupuacu.html" class="btn btn-danger w-100">Ver detalhes</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+    
+        <footer class="footer-got-sweetie mt-5">
+          <div class="container py-4 text-center">
+            <img
+              src="LOGO/eguadoce.png"
+              alt="Logo Égua do doce!"
+              width="40"
+              height="40"
+              class="mb-2"
+            />
+            <p
+              class="mb-1"
+              style="
+                font-family: 'Cinzel', serif;
+                color: #ffffff;
+                font-size: 1.2rem;
+                letter-spacing: 1px;
+              "
+            >
+              Égua do doce! &copy; 2025
+            </p>
+            <p class="mb-0" style="color: #ffffff; font-size: 0.95rem">
+              Doces deliciosos com origem paraense.<br />
+              Siga-nos nas redes sociais:
+              <a href="#" class="ms-2 text-danger"
+                ><i class="bi bi-instagram"></i
+              ></a>
+              <a href="#" class="ms-2 text-danger"
+                ><i class="bi bi-facebook"></i
+              ></a>
+            </p>
+          </div>
+        </footer>
+  </body>
+</html>

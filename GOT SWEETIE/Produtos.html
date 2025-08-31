@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Produtos - Égua do doce!</title>
+    <link rel="icon" type="image/png" href="LOGO/eguadoce.png" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css"
+    />
+    <link
+      rel="import"
+      href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&display=swap"
+    />
+  </head>
+  <style>
+    body {
+      background-color: #e2e2e2;
+    }
+    .navbar-expand-lg {
+      background-color: #ff8903a4;
+    }
+    .egua-title {
+      font-family: "Cinzel", serif;
+      color: #000000;
+      letter-spacing: 2px;
+      text-shadow: 2px 2px 8px #000000;
+    }
+
+    .egua-card {
+      background: #ffffff;
+      color: #000000;
+      border: 2px solid #db8727;
+      box-shadow: 0 4px 16px rgba(156, 156, 156, 0.533);
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+    .egua-card:hover {
+      box-shadow: 0 8px 32px #d6772acc;
+    }
+    .egua-card-title {
+      color: #000000;
+      font-family: "Cinzel", serif;
+      letter-spacing: 1px;
+      text-shadow: 1px 1px 6px #ff5500;
+    }
+    .egua-card-footer {
+      background: transparent;
+      border-top: 2px solid #7c2f18;
+    }
+    .btn-danger {
+      background: linear-gradient(90deg, #7c4d18 0%, #e65339 100%);
+      border: none;
+      font-family: "Cinzel", serif;
+      letter-spacing: 1px;
+      box-shadow: 0 2px 8px #0006;
+    }
+    .btn-danger:hover {
+      background: linear-gradient(90deg, #e68d39 0%, #7c5118 100%);
+      color: #fff;
+      box-shadow: 0 4px 16px #7c1834cc;
+    }
+    .footer-got-sweetie {
+      background: #a86c2c;
+      color: #fff;
+      border-top-left-radius: 24px;
+      border-top-right-radius: 24px;
+      box-shadow: 0 -2px 12px #d4a04a44;
+    }
+    .footer-got-sweetie a {
+      color: #ffe6b0 !important;
+      font-size: 1.2rem;
+    }
+    .footer-got-sweetie a:hover {
+      color: #fff8f0 !important;
+    }
+  </style>
+
+  <body>
+    <nav class="navbar navbar-expand-lg" data-bs-theme="dark">
+      <div class="container-fluid">
+        <a class="navbar-brand" href="inicio.html">
+          <img
+            src="LOGO/eguadoce.png"
+            alt="Logo"
+            width="30"
+            height="30"
+            class="d-inline-block align-text-top"
+          />
+          Égua do doce!
+        </a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+          aria-controls="navbarNav"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav">
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="inicio.html"
+                >Início</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="Produtos.html">Produto</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="sobre.html">Sobre</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <div class="container my-5">
+      <div class="row row-cols-1 row-cols-md-3 g-4">
+        <!-- Card 1 -->
+        <div class="col">
+          <div class="card h-100 egua-card">
+            <img
+              src="IMG PRODUTOS/bolo-de-castanha-do-para.jpg"
+              class="card-img-top"
+              alt="Bolo de Castanha do Pará"
+            />
+            <div class="card-body">
+              <h5 class="card-title egua-card-title">
+                Bolo de Castanha do Pará
+              </h5>
+              <p class="card-text">
+                A cara da nossa região: fofinho, úmido e com aquele sabor
+                marcante da castanha amazônica. Simples e elegante ao mesmo
+                tempo, combina perfeitamente com um café ou chá da tarde. Além
+                de gostoso, é nutritivo, cheio de proteínas e energia natural.
+                Um pedaço e pronto, já dá aquela sensação de aconchego caseiro.
+              </p>
+            </div>
+            <div class="card-footer bg-transparent border-danger">
+              <a href="BoloC.html" class="btn btn-danger w-100"
+                >Ver detalhes</a
+              >
+            </div>
+          </div>
+        </div>
+        <!-- Card 2 -->
+        <div class="col">
+          <div class="card h-100 egua-card">
+            <img
+              src="IMG PRODUTOS/bolo-de-macaxeira-doces.jpg"
+              class="card-img-top"
+              alt="Bolo de Macaxeira"
+            />
+            <div class="card-body">
+              <h5 class="card-title egua-card-title">Bolo de Macaxeira</h5>
+              <p class="card-text">
+                O bolo de macaxeira é pura tradição! Feito com a raiz ralada,
+                fica cremoso por dentro e douradinho por fora, com aquele sabor
+                levemente adocicado que conquista qualquer um. É a receita que
+                lembra casa de vó, perfeita pra lanchar e compartilhar com a
+                família. Simples, mas irresistível.
+              </p>
+            </div>
+            <div class="card-footer bg-transparent border-danger">
+              <a href="BoloM.html" class="btn btn-danger w-100">Ver detalhes</a>
+            </div>
+          </div>
+        </div>
+        <!-- Card 3 -->
+        <div class="col">
+          <div class="card h-100 egua-card">
+            <img
+              src="IMG PRODUTOS/bombom-de-castanha-do-para.jpg"
+              class="card-img-top"
+              alt="Bombom de Castanha do Pará"
+            />
+            <div class="card-body">
+              <h5 class="card-title egua-card-title">
+                Bombom de Castanha do Pará
+              </h5>
+              <p class="card-text">
+                O bombom de castanha-do-pará é um pedacinho da Amazônia em forma
+                de doce. Crocante por dentro, com a castanha inteira ou
+                triturada, e coberto por uma camada generosa de chocolate, ele
+                mistura o sabor intenso da castanha com a doçura do chocolate. É
+                pequeno no tamanho, mas enorme no sabor — impossível comer só
+                um!
+              </p>
+            </div>
+            <div class="card-footer bg-transparent border-danger">
+              <a href="Bombom-Castanha.html" class="btn btn-danger w-100"
+                >Ver detalhes</a
+              >
+            </div>
+          </div>
+        </div>
+        <div class="col">
+          <div class="card h-100 egua-card">
+            <img
+              src="IMG PRODUTOS/bombom.jpg"
+              class="card-img-top"
+              alt="Bombom de Cupuaçu"
+            />
+            <div class="card-body">
+              <h5 class="card-title egua-card-title">Bombom de Cupuaçu</h5>
+              <p class="card-text">
+                O bombom de cupuaçu é clássico do Pará! A casquinha de chocolate
+                crocante contrasta com o recheio cremoso e azedinho do cupuaçu,
+                criando uma explosão de sabor única. É doce na medida certa,
+                refrescante e marcante, perfeito pra quem ama as delícias
+                amazônicas.
+              </p>
+            </div>
+            <div class="card-footer bg-transparent border-danger">
+              <a href="Bombom-Cupuacu.html" class="btn btn-danger w-100"
+                >Ver detalhes</a
+              >
+            </div>
+          </div>
+        </div>
+        <div class="col">
+          <div class="card h-100 egua-card">
+            <img
+              src="IMG PRODUTOS/mingau-de-tapioca.jpg"
+              class="card-img-top"
+              alt="Mingau de Tapioca"
+            />
+            <div class="card-body">
+              <h5 class="card-title egua-card-title">Mingau de Tapioca</h5>
+              <p class="card-text">
+                O mingau de tapioca é aquele doce simples e cheio de memória
+                afetiva. Cremoso, feito com leite, açúcar e a tapioca granulada,
+                fica levinho e aconchegante. Pode ser servido quentinho ou
+                gelado, sempre com um toque de canela ou coco ralado por cima. É
+                tradição que nunca sai de moda e conquista no primeiro
+                colherada.
+              </p>
+            </div>
+            <div class="card-footer bg-transparent border-danger">
+              <a href="Mingau.html" class="btn btn-danger w-100"
+                >Ver detalhes</a
+              >
+            </div>
+          </div>
+        </div>
+        <div class="col">
+          <div class="card h-100 egua-card">
+            <img
+              src="IMG PRODUTOS/mousse-de-bacuri.jpg"
+              class="card-img-top"
+              alt="Mousse de Bacuri"
+            />
+            <div class="card-body">
+              <h5 class="card-title egua-card-title">Mousse de Bacuri</h5>
+              <p class="card-text">
+                A mousse de bacuri é uma sobremesa que carrega o sabor exótico
+                da Amazônia. Cremosa e leve, traz o doce azedinho característico
+                da fruta, resultando em um equilíbrio perfeito entre frescor e
+                intensidade. Servida bem gelada, é refrescante e irresistível,
+                daquelas que fazem qualquer refeição terminar com chave de ouro.
+              </p>
+            </div>
+            <div class="card-footer bg-transparent border-danger">
+              <a href="Mousse.html" class="btn btn-danger w-100"
+                >Ver detalhes</a
+              >
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+
+    <footer class="footer-got-sweetie mt-5">
+          <div class="container py-4 text-center">
+            <img
+              src="LOGO/eguadoce.png"
+              alt="Logo Égua do doce!"
+              width="40"
+              height="40"
+              class="mb-2"
+            />
+            <p
+              class="mb-1"
+              style="
+                font-family: 'Cinzel', serif;
+                color: #ffffff;
+                font-size: 1.2rem;
+                letter-spacing: 1px;
+              "
+            >
+              Égua do doce! &copy; 2025
+            </p>
+            <p class="mb-0" style="color: #ffffff; font-size: 0.95rem">
+              Doces deliciosos com origem paraense.<br />
+              Siga-nos nas redes sociais:
+              <a href="#" class="ms-2 text-danger"
+                ><i class="bi bi-instagram"></i
+              ></a>
+              <a href="#" class="ms-2 text-danger"
+                ><i class="bi bi-facebook"></i
+              ></a>
+            </p>
+          </div>
+        </footer>
+  </body>
+</html>
